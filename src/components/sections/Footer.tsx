@@ -2,7 +2,7 @@ import Link from 'next/link'
 
 import { Container } from '@/components/ui/Container'
 import { Logo } from '@/components/ui/Logo'
-import { WhatsApp } from '@/components/ui/Icon'
+import { Mail, WhatsApp } from '@/components/ui/Icon'
 import { navigation, siteConfig, whatsappLink } from '@/lib/site'
 import { services } from '@/lib/services'
 
@@ -65,7 +65,11 @@ export function Footer() {
               {siteConfig.phone}
             </a>
             {siteConfig.email && (
-              <a href={`mailto:${siteConfig.email}`} className="block transition hover:text-gold-400">
+              <a
+                href={`mailto:${siteConfig.email}`}
+                className="flex items-center gap-2 break-all transition hover:text-gold-400"
+              >
+                <Mail className="h-4 w-4 shrink-0" />
                 {siteConfig.email}
               </a>
             )}

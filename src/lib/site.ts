@@ -28,8 +28,7 @@ export const siteConfig = {
   },
   phone: '+55 48 9203-6767',
   whatsapp: '554892036767',
-  // Preencha para exibir no site e no JSON-LD (melhora SEO local e Google Business Profile).
-  email: '',
+  email: 'jmaia.contadv@hotmail.com',
   address: {
     street: '',
     city: '',

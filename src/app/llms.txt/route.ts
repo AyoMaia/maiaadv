@@ -17,6 +17,7 @@ export function GET() {
     `${siteConfig.name} é um escritório de advocacia tributária fundado e liderado pelo Dr. ${siteConfig.lawyer.name}, ${siteConfig.lawyer.title.toLowerCase()}${siteConfig.lawyer.oab ? ` (${siteConfig.lawyer.oab})` : ''}, com mais de 15 anos de experiência e mais de 50 cursos e certificações em Direito Tributário. Atende empresas de todo o Brasil de forma online.`,
     '',
     `- Contato (WhatsApp): ${siteConfig.phone} (https://wa.me/${siteConfig.whatsapp})`,
+    `- E-mail: ${siteConfig.email}`,
     `- Site: ${url}`,
     '',
     '## Serviços',
