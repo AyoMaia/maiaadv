@@ -1,27 +1,24 @@
-import Link from 'next/link'
+import type { Metadata } from 'next'
+import { Button } from '@/components/ui/Button'
+import { Logo } from '@/components/ui/Logo'
 
-import { Button } from '@/components/Button'
-import { Logo } from '@/components/Logo'
-import { SlimLayout } from '@/components/SlimLayout'
+export const metadata: Metadata = {
+  title: 'Página não encontrada',
+  robots: { index: false },
+}
 
 export default function NotFound() {
   return (
-    <SlimLayout>
-      <div className="flex">
-        <Link href="/" aria-label="Home">
-          <Logo className="h-10 w-auto" />
-        </Link>
-      </div>
-      <p className="mt-20 text-sm font-medium text-gray-700">404</p>
-      <h1 className="mt-3 text-lg font-semibold text-gray-900">
-        Page not found
-      </h1>
-      <p className="mt-3 text-sm text-gray-700">
-        Sorry, we couldn’t find the page you’re looking for.
+    <main className="flex min-h-dvh flex-col items-center justify-center bg-ink-950 px-6 text-center">
+      <Logo />
+      <p className="mt-16 font-serif text-7xl text-gold-400 italic">404</p>
+      <h1 className="mt-4 text-2xl font-semibold text-white">Página não encontrada</h1>
+      <p className="mt-3 max-w-sm text-white/60">
+        O endereço que você procurou não existe ou foi movido.
       </p>
       <Button href="/" className="mt-10">
-        Go back home
+        Voltar para o início
       </Button>
-    </SlimLayout>
+    </main>
   )
 }
