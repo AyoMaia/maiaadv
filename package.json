@@ -1,44 +1,36 @@
 {
   "name": "maiaadv",
-  "version": "0.1.0",
+  "version": "2.0.0",
   "private": true,
+  "author": "AyoMaia",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "test": "jest"
-  },
-  "browserslist": "defaults, not ie <= 11",
-  "dependencies": {
-    "@headlessui/react": "^2.0.1",
-    "@headlessui/tailwindcss": "^0.2.0",
-    "@tailwindcss/forms": "^0.5.3",
-    "@types/node": "^20.10.8",
-    "@types/react": "^18.2.47",
-    "@types/react-dom": "^18.2.18",
-    "autoprefixer": "^10.4.12",
-    "clsx": "^2.1.0",
-    "framer-motion": "^12.4.2",
-    "next": "^14.2.4",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
-    "sharp": "^0.33.4",
-    "tailwindcss": "^3.4.1",
-    "typescript": "^5.3.3",
-    "vercel": "^32.3.0"
-  },
-  "devDependencies": {
-    "eslint": "^8.56.0",
-    "eslint-config-next": "^14.0.4",
-    "jest": "^27.5.1",
-    "prettier": "^3.3.2",
-    "prettier-plugin-tailwindcss": "^0.6.5",
-    "sharp": "0.33.1"
+    "lint": "eslint .",
+    "typecheck": "tsc --noEmit",
+    "format": "prettier --write ."
   },
   "engines": {
-    "node": "20.x"
+    "node": ">=22.22.2"
   },
-  "author": "AyoMaia",
-  "license": "MIT"
+  "dependencies": {
+    "clsx": "2.1.1",
+    "framer-motion": "15.0.1",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.5",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.1",
+    "prettier": "3.10.2",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "tailwindcss": "4.3.5",
+    "typescript": "6.0.3"
+  }
 }

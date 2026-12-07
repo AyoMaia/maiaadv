@@ -1,29 +1,31 @@
-import Image from 'next/image'
-import { CallToAction } from '@/components/CallToAction'
-import { Faqs } from '@/components/Faqs'
-import { Footer } from '@/components/Footer'
-import { Header } from '@/components/Header'
-import { Hero } from '@/components/Hero'
-import background from '@/images/background-hero.jpg'
-import backgroundMobile from '@/images/background-mobile.png'
-import { Services } from '@/components/Services'
-import { About } from '@/components/About'
+import { Header } from '@/components/sections/Header'
+import { Hero } from '@/components/sections/Hero'
+import { TaxMarquee } from '@/components/sections/TaxMarquee'
+import { Problems } from '@/components/sections/Problems'
+import { Services } from '@/components/sections/Services'
+import { Process } from '@/components/sections/Process'
+import { About } from '@/components/sections/About'
+import { FaqSection } from '@/components/sections/FaqSection'
+import { CallToAction } from '@/components/sections/CallToAction'
+import { Footer } from '@/components/sections/Footer'
+import { JsonLd } from '@/components/JsonLd'
+import { faqs } from '@/lib/site'
+import { faqSchema, graph } from '@/lib/schema'
 
 export default function Home() {
   return (
     <>
+      <JsonLd data={graph(faqSchema(faqs))} />
       <Header />
-      <div className='fixed w-full h-full -z-10'>
-        <Image src={background} alt='Background' fill className='relative -z-10 md:block hidden'></Image>
-        <Image src={backgroundMobile} alt='Background' fill className='relative -z-10 md:hidden'></Image>
-      </div>
-      
-      <Hero />
-      <main>
+      <main id="conteudo">
+        <Hero />
+        <TaxMarquee />
+        <Problems />
         <Services />
+        <Process />
         <About />
+        <FaqSection />
         <CallToAction />
-        <Faqs />
       </main>
       <Footer />
     </>
